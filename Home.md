@@ -21,6 +21,8 @@ This page contains documents and links to the work we will refer to
     ctrl+b, c                               # create a new window
     ctrl+b, [0-9]                           # go to a window
     ```
-    - intermediate : go through the [reference](https://danielmiessler.com/study/tmux/#reference)
+    - intermediate
+        - go through the [reference](https://danielmiessler.com/study/tmux/#reference)
+        - instead of ```tmux```, use ```tmux -S /path/to/tmux-shared``` to share tmux screens (so long as the file /path/to/tmux-shared is accessible to users)
 
 
