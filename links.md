@@ -1,5 +1,5 @@
 
- * Paper 1  // Please add link here
+ * [VGG](https://arxiv.org/pdf/1409.1556.pdf) Visual Geometry Group - Very Deep Convolutional Networks for Large-Scale Image Recognition
  * Paper 2  // Please add link here
  * [Tutorial](http://www.robots.ox.ac.uk/~vgg/practicals/cnn/) // Tutorial on how VGG was coded
  * [CNN](http://deeplearning.net/tutorial/lenet.html) Convolutional Neural Networks as described on deeplearning.net website; includes code samples for Theano
